@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company_report>
+    <entreprise>
+        <nom>TechVision Solutions</nom>
+        <date_rapport>2025-03-21</date_rapport>
+        <adresse>
+            <rue>125 Avenue de l'Innovation</rue>
+            <ville>Casablanca</ville>
+            <pays>Maroc</pays>
+            <code_postal>20000</code_postal>
+        </adresse>
+        <contact>
+            <email>contact@techvision.ma</email>
+            <telephone>+212 6 45 78 92 10</telephone>
+            <site_web>www.techvision.ma</site_web>
+        </contact>
+    </entreprise>
+
+    <employes>
+        <employe id="1">
+            <nom>Amina El Haddad</nom>
+            <poste>Ingénieur Logiciel</poste>
+            <salaire>12000</salaire>
+            <anciennete>5</anciennete>
+        </employe>
+        <employe id="2">
+            <nom>Youssef Benali</nom>
+            <poste>Chef de Projet</poste>
+            <salaire>15000</salaire>
+            <anciennete>7</anciennete>
+        </employe>
+        <employe id="3">
+            <nom>Sofia Moussaoui</nom>
+            <poste>UI/UX Designer</poste>
+            <salaire>10000</salaire>
+            <anciennete>3</anciennete>
+        </employe>
+    </employes>
+
+    <produits>
+        <produit>
+            <code>PV-1001</code>
+            <nom>Laptop Pro Vision</nom>
+            <categorie>Informatique</categorie>
+            <prix>14500</prix>
+            <stock>25</stock>
+            <top_vente>true</top_vente>
+        </produit>
+        <produit>
+            <code>SM-2020</code>
+            <nom>Smart Vision X</nom>
+            <categorie>Téléphone</categorie>
+            <prix>8900</prix>
+            <stock>45</stock>
+            <top_vente>true</top_vente>
+        </produit>
+        <produit>
+            <code>AC-3003</code>
+            <nom>Casque Audio Bass+</nom>
+            <categorie>Accessoires</categorie>
+            <prix>350</prix>
+            <stock>100</stock>
+            <top_vente>false</top_vente>
+        </produit>
+    </produits>
+
+    <clients>
+        <client id="101">
+            <nom>Alpha Industries</nom>
+            <type>Entreprise</type>
+            <localisation>Rabat</localisation>
+            <montant_achats>82000</montant_achats>
+        </client>
+        <client id="102">
+            <nom>Omar El Idrissi</nom>
+            <type>Particulier</type>
+            <localisation>Casablanca</localisation>
+            <montant_achats>5400</montant_achats>
+        </client>
+    </clients>
+
+    <ventes_mensuelles>
+        <mois nom="Janvier">125000</mois>
+        <mois nom="Février">138000</mois>
+        <mois nom="Mars">149500</mois>
+    </ventes_mensuelles>
+
+    <transactions>
+        <transaction id="TX001">
+            <client>Alpha Industries</client>
+            <produit>Laptop Pro Vision</produit>
+            <quantite>4</quantite>
+            <montant>58000</montant>
+            <date>2025-03-10</date>
+        </transaction>
+        <transaction id="TX002">
+            <client>Omar El Idrissi</client>
+            <produit>Smart Vision X</produit>
+            <quantite>1</quantite>
+            <montant>8900</montant>
+            <date>2025-03-15</date>
+        </transaction>
+    </transactions>
+</company_report>
+
